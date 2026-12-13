@@ -6,6 +6,13 @@ category: "Calculators"
 author: "ee"
 ---
 
+## Goal
+
+- Share price mupltiplier
+- Number of shares (slider)
+- Low [default 1]
+- High [default 100]
+
 ## Share value (price and quantity)
 
 Adjust the starting price, add shares, or change the price increase to see the totals update.
