@@ -1,0 +1,12 @@
+
+can i sell covered calls with vanguard?
+
+Yes—you can sell covered calls in a Vanguard brokerage account once you're approved for options trading (typically Level 1) and hold 100 shares of the underlying security per contract. Check the Vanguard Options Trading Guide for current terms and disclosures before you start. [1] (https://www.youtube.com/watch?v=W7ew4a0-B_k&t=35), [2] (https://investor.vanguard.com/investor-resources-education/online-trading/options-trading), [3] (https://investor.vanguard.com/investor-resources-education/understanding-investment-types/what-are-call-put-options), [4] (https://finance.yahoo.com/news/options-trading-permissions-vanguard-110000002.html)
+
+How it works at Vanguard
+
+• Approval & shares: Submit an options application in your brokerage account (you'll share details like your investment objective, income, net worth, and trading experience). Uncovered (naked) calls aren't allowed. [1] (https://investor.vanguard.com/investor-resources-education/understanding-investment-types/what-are-call-put-options), [2] (https://finance.yahoo.com/news/options-trading-permissions-vanguard-110000002.html)
+• Placing the trade: Once approved, use the options trading flow to select a call, choose Sell to open, and pick your strike price and expiration date. [1] (https://www.youtube.com/watch?v=W7ew4a0-B_k&t=35)
+• Settlement & assignment: Options trades follow a T+1 settlement cycle (next business day). Contracts that finish $0.01 or more in the money are generally subject to automatic exercise/assignment unless instructions are given before the cutoff, and manual exercise requests require calling Vanguard Brokerage Services at 800-992-8327. [1] (https://personal.vanguard.com/forms/v790.pdf?2210221217), [2] (https://investor.vanguard.com/investor-resources-education/online-trading/options-trading)
+• Fees & tooling: On Reddit, multiple users reported a flat $1 per-contract commission (confirm your exact tier against Vanguard's published fee schedule), and some traders pair Vanguard with external analytics if they want deeper Greeks/volatility views. [1] (https://www.youtube.com/watch?v=W7ew4a0-B_k&t=35), [2] (https://www.reddit.com/r/options/comments/1d5s2hk/selling_cover_call_options_at_vanguard/)
+If you share which ETF or stock you're looking at and whether you're trading in a taxable or retirement account, I can walk through assignment, dividend, and tax trade-offs to watch.
