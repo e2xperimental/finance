@@ -4,7 +4,9 @@ title: Lifetime performance vs gain loss?
 date: 2026-12-19 10:00:00 -0000
 category: "Vanguard"
 ---
-Your Vanguard app shows a positive 3% lifetime return alongside negative holding gain/loss figures because those two numbers measure completely different things: total investment performance (including dividends, interest, and past sales) versus unrealized tax cost basis on the specific shares you still own today. [1] (https://investor.vanguard.com/investor-resources-education/taxes/cost-basis-isnt-performance), [2] (https://investor.vanguard.com/investor-resources-education/portfolio-management/performance-details), [3] (https://highpassasset.com/investor-returns-vs-unrealized-gain-loss-cost-basis-reporting/)
+Why does my Vanguard app show a 3% lifetime return when each of my holdings show a negative lifetime gain/loss?
+
+It shows a positive 3% lifetime return alongside negative holding gain/loss figures because those two numbers measure completely different things: total investment performance (including dividends, interest, and past sales) versus unrealized tax cost basis on the specific shares you still own today. [1] (https://investor.vanguard.com/investor-resources-education/taxes/cost-basis-isnt-performance), [2] (https://investor.vanguard.com/investor-resources-education/portfolio-management/performance-details), [3] (https://highpassasset.com/investor-returns-vs-unrealized-gain-loss-cost-basis-reporting/)
 
 1. Reinvested Dividends Increase Your Cost Basis
 
